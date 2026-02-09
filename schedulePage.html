@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Schedule Section</title>
+
+    <style>
+      
+        body {
+            margin: 0;              
+            background-color: #0E1628;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+
+        .event-schedule-section {
+            padding: 80px 0;
+        }
+
+        .event-schedule-section .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .event-schedule-section .section-title {
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #ffffff;
+        }
+
+       
+        .event-schedule-section .schedule-item {
+            padding: 28px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            transition: background 0.3s ease;
+        }
+
+        .event-schedule-section .session-time {
+            font-size: 14px;
+            color: #9fb4cc;
+            margin-bottom: 8px;
+        }
+
+        .event-schedule-section .session-title {
+            font-size: 22px;
+            color: #ffffff;
+            margin-bottom: 10px;
+            transition: color 0.3s ease;
+        }
+
+        
+        .event-schedule-section .schedule-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .event-schedule-section .schedule-item:hover .session-title {
+            color: #6ec1ff;
+        }
+
+        .event-schedule-section .session-description {
+            font-size: 16px;
+            color: #d1d9e6;
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .event-schedule-section .session-speaker {
+            font-size: 14px;
+            color: #aab6c8;
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="event-schedule-section">
+    <div class="container">
+        <h2 class="section-title">Event Schedule</h2>
+
+        <div class="schedule-item">
+            <div class="session-time">10:00 AM – 10:30 AM</div>
+            <h3 class="session-title">Opening Ceremony</h3>
+            <p class="session-description">
+                Welcome address and introduction to the event agenda.
+            </p>
+            <div class="session-speaker">Speaker: John Doe</div>
+        </div>
+
+        <div class="schedule-item">
+            <div class="session-time">10:30 AM – 11:30 AM</div>
+            <h3 class="session-title">Keynote Session</h3>
+            <p class="session-description">
+                Keynote talk on industry trends and future insights.
+            </p>
+            <div class="session-speaker">Speaker: Jane Smith</div>
+        </div>
+
+        <div class="schedule-item">
+            <div class="session-time">11:30 AM – 12:15 PM</div>
+            <h3 class="session-title">Technical Workshop</h3>
+            <p class="session-description">
+                Hands-on workshop with practical demonstrations.
+            </p>
+            <div class="session-speaker">Speaker: Alex Brown</div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
