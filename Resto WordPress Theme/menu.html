@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu</title>
+
+<style>
+/* ===============================
+   GLOBAL
+
+   
+================================ */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* ===============================
+   NAVBAR (same as your pages)
+================================ */
+.navbar {
+    background: #333;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+/* ===============================
+   MENU PAGE
+================================ */
+.menu-page {
+    padding: 80px 20px;
+    min-height: 100vh;
+
+    background-image: url("restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.menu-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* ===============================
+   MENU CATEGORY
+================================ */
+.menu-category {
+    margin-bottom: 56px;
+}
+
+.menu-category h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2e2727;
+    margin-bottom: 32px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e5e5e5;
+}
+
+/* ===============================
+   MENU ITEM
+================================ */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 12px;
+    border-bottom: 1px dashed #e0e0e0;
+    transition: background-color 0.25s ease;
+}
+
+.menu-item:hover {
+    background-color: #fff3f3;
+}
+
+/* ===============================
+   ITEM INFO
+================================ */
+.item-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.item-info p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* ===============================
+   PRICE
+================================ */
+.price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #b22222;
+    white-space: nowrap;
+}
+/* ===============================
+   BASE RESET
+================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+.site-footer {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  padding: 56px 0 24px;
+  font-size: 14px;
+}
+
+/* ===============================
+   FOOTER CONTAINER (GRID)
+================================ */
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 32px;
+
+  align-items: start;
+}
+
+/* ===============================
+   FOOTER COLUMN
+================================ */
+
+.footer-column {
+  min-width: 0;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+
+.footer-column h3 {
+  margin-bottom: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.4px;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.footer-column p {
+  margin-bottom: 10px;
+  line-height: 1.7;
+  color: #bdbdbd;
+}
+
+/* ===============================
+   LISTS
+================================ */
+
+.footer-column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   LINKS
+================================ */
+
+.footer-column a {
+  color: #bdbdbd;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-column a:hover {
+  color: #ffffff;
+}
+
+/* ===============================
+   SOCIAL LINKS
+================================ */
+
+.social-links li a {
+  font-weight: 500;
+}
+
+/* ===============================
+   FOOTER BOTTOM
+================================ */
+
+.footer-bottom {
+  margin-top: 48px;
+  padding-top: 16px;
+  text-align: center;
+
+  font-size: 13px;
+  color: #9e9e9e;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ===============================
+   ACCESSIBILITY
+================================ */
+
+.footer-column a:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Restaurant</div>
+    <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="location.html">Location</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<!-- MENU PAGE -->
+<main class="menu-page">
+  <div class="menu-container">
+
+    <section class="menu-category">
+      <h2>Starters</h2>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Tomato Soup</h3>
+          <p>Fresh tomatoes with herbs</p>
+        </div>
+        <span class="price">₹90</span>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Veg Spring Rolls</h3>
+          <p>Crispy rolls with dipping sauce</p>
+        </div>
+        <span class="price">₹120</span>
+      </div>
+    </section>
+
+    <section class="menu-category">
+      <h2>Main Course</h2>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Mast Biryani (Grand Vegetable Biryani)</h3>
+          <p>
+            A colorful and aromatic rice dish with paneer, chickpeas,
+            sweet potatoes, and rich spices.
+          </p>
+        </div>
+        <span class="price">₹450</span>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Grilled Flatiron Steak</h3>
+          <p>
+            Hearty grilled steak served with rosemary potatoes.
+          </p>
+        </div>
+        <span class="price">₹250</span>
+      </div>
+    </section>
+
+    <section class="menu-category">
+      <h2>Desserts</h2>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Gulab Jamun</h3>
+          <p>
+            Soft milk dumplings soaked in cardamom-flavored sugar syrup.
+          </p>
+        </div>
+        <span class="price">₹50</span>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Crème Brûlée</h3>
+          <p>
+            Creamy vanilla custard topped with caramelized sugar.
+          </p>
+        </div>
+        <span class="price">₹80</span>
+      </div>
+    </section>
+
+    <section class="menu-category">
+      <h2>Beverages</h2>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Green Apple Mojito</h3>
+          <p>
+            Refreshing green apple drink with mint and soda.
+          </p>
+        </div>
+        <span class="price">₹180</span>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <h3>Cold Coffee</h3>
+          <p>
+            Chilled coffee blended with milk and ice.
+          </p>
+        </div>
+        <span class="price">₹120</span>
+      </div>
+    </section>
+
+  </div>
+</main>
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+      <!-- ABOUT -->
+      <div class="footer-column">
+        <h3>About Us</h3>
+        <p>
+          We are a cozy restaurant serving delicious food made with
+          fresh ingredients for a memorable dining experience.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="location.html">Location</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- OPENING HOURS -->
+      <div class="footer-column">
+        <h3>Opening Hours</h3>
+        <p>Monday – Friday: 10:00 AM – 10:00 PM</p>
+        <p>Saturday – Sunday: 9:00 AM – 11:00 PM</p>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>
+          📍 <a href="#">MG Road, Bengaluru</a>
+        </p>
+        <p>📞 +91 98765 43210</p>
+      </div>
+
+      <!-- SOCIAL MEDIA -->
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul class="social-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+      <p>© 2026 Restaurant . All rights reserved.</p>
+    </div>
+
+  </footer>
+</body>
+</html>
