@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Search Results - Creator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-flex">
+
+            <div class="logo">
+                <h1>CREATOR</h1>
+            </div>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Authorpage.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="category.html">Category</a></li>
+                </ul>
+            </nav>
+
+            <form class="search-form" id="globalSearchForm">
+                <input type="text" id="searchInput" placeholder="Search articles..." required>
+                <button type="submit">Search</button>
+            </form>
+
+        </div>
+    </header>
+
+    <!-- Search Hero -->
+    <section class="search-hero">
+        <div class="container">
+            <h2 id="searchTitle"></h2>
+            <p class="search-subtitle">
+                Showing results based on your search query.
+            </p>
+        </div>
+    </section>
+
+    <!-- Search Results -->
+    <section class="search-results-section">
+        <div class="container">
+            <div id="results" class="search-results-grid"></div>
+        </div>
+    </section>
+    <div class="error-404">
+        <h1>404</h1>
+        <h2>Page Not Found</h2>
+        <p>
+            Sorry, the page you are looking for does not exist
+            or may have been moved.
+        </p>
+
+        <a class="back-home" href="Index.html">Back to Home</a>
+    </div>
+    <script src="search.js"></script>
+</body>
+
+</html>
