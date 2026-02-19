@@ -1,0 +1,248 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Main Container */
+.Authorpage-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Back to Home Button */
+.back-home {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-home:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+
+/* Author Info */
+
+.authorinformation img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.authorinformation img:hover {
+    transform: scale(1.05);
+}
+
+.authorinformation h2 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.authorinformation p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.authorinformation a {
+    display: block;
+    font-size: 14px;
+    color: #007bff;
+    text-decoration: none;
+    margin: 5px 0;
+    font-weight: 500;
+}
+
+.authorinformation a:hover {
+    text-decoration: underline;
+}
+
+/* Divider */
+hr {
+    margin: 30px 0;
+    border: none;
+    height: 1px;
+    background: #ddd;
+}
+
+/* Section Title */
+h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Posts */
+.posts ul {
+    list-style: none;
+}
+
+.posts ul li {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover */
+.posts ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Post Image */
+.posts ul li img {
+    width: 90px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 15px;
+    transition: transform 0.3s ease;
+}
+
+/* Image Hover */
+.posts ul li:hover img {
+    transform: scale(1.1);
+}
+
+/* Post Link */
+.posts ul li a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Link Hover */
+.posts ul li a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .posts ul li {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .posts ul li img {
+        margin-bottom: 10px;
+        margin-right: 0;
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer Styles */
+.site-footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 30px 20px 20px;
+  font-size: 14px;
+  margin-top: auto;   /* footer bottom lo push avuthundi */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-container h3 {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-about p {
+  line-height: 1.6;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-menu li {
+  margin-bottom: 6px;
+}
+
+ .footer-menu a {
+  color: #ccc;
+   text-decoration: none; 
+}
+
+.footer-menu a:hover {
+  color: #15b0c4c1;
+  /* text-decoration: underline; */
+}  
+   
+/* .footer-menu a,
+.social-links a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-menu a:hover,
+.social-links a:hover {
+  color: #fff;
+  padding-left: 4px;
+} */
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #333;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
