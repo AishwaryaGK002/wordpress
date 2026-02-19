@@ -1,0 +1,64 @@
+/* PAGE BACKGROUND */
+.menu-page{
+    min-height: calc(100vh - 70px);
+    background:url("/restaurant/restaurant.jpg") center/cover no-repeat;
+    padding:60px 20px;
+}
+
+/* WHITE CARD CONTAINER */
+.menu-container{
+    max-width:1100px;
+    margin:auto;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:14px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.25);
+}
+
+/* CATEGORY TITLE */
+.menu-category{
+    margin-bottom:45px;
+}
+
+.menu-category h2{
+    border-bottom:3px solid orange;
+    display:inline-block;
+    padding-bottom:6px;
+    margin-bottom:20px;
+}
+
+/* ITEM ROW */
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    padding:16px 0;
+    border-bottom:1px dashed #ccc;
+    transition:0.25s;
+}
+
+.menu-item:last-child{
+    border-bottom:none;
+}
+
+.menu-item:hover{
+    transform:translateX(5px);
+}
+
+/* TEXT */
+.item-info h3{
+    margin:0;
+}
+
+.item-info p{
+    margin:5px 0 0;
+    color:#555;
+}
+
+/* PRICE */
+.price{
+    font-weight:bold;
+    color:orange;
+    font-size:18px;
+    white-space:nowrap;
+}

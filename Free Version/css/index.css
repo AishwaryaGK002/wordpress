@@ -1,0 +1,23 @@
+.hero{
+    height:calc(100vh - 70px);
+    background:url("/restaurant/restaurant.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero-content a{
+    background:orange;
+    padding:10px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}

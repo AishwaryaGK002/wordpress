@@ -1,0 +1,43 @@
+/* CONTACT PAGE HERO BACKGROUND */
+.hero{
+    min-height:calc(100vh - 70px);
+    background:url("/restaurant/restaurant.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+/* CONTACT FORM BOX */
+.container{
+    width:420px;
+    background:rgba(255,255,255,0.92);
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.container input,
+.container textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.container button{
+    width:100%;
+    padding:12px;
+    background:orange;
+    border:none;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.container button:hover{
+    background:darkorange;
+}
